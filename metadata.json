@@ -1,0 +1,6 @@
+{
+  "name": "RDRS",
+  "description": "Lightweight frontend-only Ransomware Detection and Response System dashboard for cybersecurity education using simulated event data and local Shannon entropy analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
